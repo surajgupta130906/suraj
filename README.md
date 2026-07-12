@@ -1,1 +1,1 @@
-this is file for website and contain my personal detail
+this is a portfolio website and currently its under development and will be completed very soon
